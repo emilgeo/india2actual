@@ -61,7 +61,7 @@
     "@actual-app/sync-server": "^26.11.0",
     "@playwright/test": "^1.65.1",
     "@types/chrome": "^0.3.8",
-    "@types/node": "^22.10.0",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "preact": "^11.2.0",
     "selenium-webdriver": "^4.54.0",
