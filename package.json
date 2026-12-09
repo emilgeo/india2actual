@@ -51,7 +51,7 @@
     "csv-stringify": "^6.9.0",
     "exceljs": "^4.4.0",
     "fast-xml-parser": "^5.12.1",
-    "node-html-parser": "^9.0.7",
+    "node-html-parser": "^9.0.12",
     "pdfjs-dist": "^6.5.438"
   },
   "optionalDependencies": {
